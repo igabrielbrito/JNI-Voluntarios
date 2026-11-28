@@ -8,4 +8,19 @@ X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALDESC:Escalas de Julia Ferrari no JNI Voluntários
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:st-e31-p1794668880066@jni-voluntarios
+DTSTAMP:20260101T000000Z
+DTSTART:20261128T210000Z
+DTEND:20261128T223000Z
+SUMMARY:JNI | Criatividade | Captação/Edição
+DESCRIPTION:Discipulado · 18h–19h30\n\nStatus: confirmada\n\nFunção: 
+ Captação e Edição · Storys\n\nEscalados junto:\n- Ana Carolina Furla
+ n · Foto (Fotografia) · pendente\n- Gabriel Brito · Edição (Fotograf
+ ia) · confirmado\n\nApp: https://igabrielbrito.github.io/JNI-Voluntarios
+ /
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://igabrielbrito.github.io/JNI-Voluntarios/
+END:VEVENT
 END:VCALENDAR
