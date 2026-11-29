@@ -76,6 +76,19 @@ TRANSP:OPAQUE
 URL:https://igabrielbrito.github.io/JNI-Voluntarios/
 END:VEVENT
 BEGIN:VEVENT
+UID:fo-e1795913300008-gabriel@jni-voluntarios
+DTSTAMP:20260101T000000Z
+DTSTART:20261127T230000Z
+DTEND:20261128T010000Z
+SUMMARY:JNI | Criatividade | Fotografia/Edição
+DESCRIPTION:Culto JNI Distrital · 20h–22h\n\nStatus: confirmada\n\nFun
+ ção: Foto e Edição · Fotografia\n\nApp: https://igabrielbrito.github
+ .io/JNI-Voluntarios/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://igabrielbrito.github.io/JNI-Voluntarios/
+END:VEVENT
+BEGIN:VEVENT
 UID:fo-e31-gabriel@jni-voluntarios
 DTSTAMP:20260101T000000Z
 DTSTART:20261128T210000Z
