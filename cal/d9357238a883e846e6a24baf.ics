@@ -125,11 +125,11 @@ DTSTAMP:20260101T000000Z
 DTSTART:20261129T010000Z
 DTEND:20261129T023000Z
 SUMMARY:JNI | Criatividade | Edição
-DESCRIPTION:Comunhão · 22h–23h30\n\nStatus: pendente. Abra o app para 
- confirmar ou recusar.\n\nFunção: Edição · Fotografia\n\nEscalados ju
- nto:\n- Isa Venerando · Foto (Fotografia) · confirmado\n\nApp: https://
- igabrielbrito.github.io/JNI-Voluntarios/
-STATUS:TENTATIVE
+DESCRIPTION:Comunhão · 22h–23h30\n\nStatus: confirmada\n\nFunção: Ed
+ ição · Fotografia\n\nEscalados junto:\n- Isa Venerando · Foto (Fotogr
+ afia) · confirmado\n\nApp: https://igabrielbrito.github.io/JNI-Voluntari
+ os/
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 URL:https://igabrielbrito.github.io/JNI-Voluntarios/
 END:VEVENT
