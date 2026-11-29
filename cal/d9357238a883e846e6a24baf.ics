@@ -120,6 +120,20 @@ TRANSP:OPAQUE
 URL:https://igabrielbrito.github.io/JNI-Voluntarios/
 END:VEVENT
 BEGIN:VEVENT
+UID:fo-e1795925455978-gabriel@jni-voluntarios
+DTSTAMP:20260101T000000Z
+DTSTART:20261129T010000Z
+DTEND:20261129T023000Z
+SUMMARY:JNI | Criatividade | Edição
+DESCRIPTION:Comunhão · 22h–23h30\n\nStatus: pendente. Abra o app para 
+ confirmar ou recusar.\n\nFunção: Edição · Fotografia\n\nEscalados ju
+ nto:\n- Isa Venerando · Foto (Fotografia) · confirmado\n\nApp: https://
+ igabrielbrito.github.io/JNI-Voluntarios/
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+URL:https://igabrielbrito.github.io/JNI-Voluntarios/
+END:VEVENT
+BEGIN:VEVENT
 UID:fo-e35-gabriel@jni-voluntarios
 DTSTAMP:20260101T000000Z
 DTSTART:20261208T120000Z
