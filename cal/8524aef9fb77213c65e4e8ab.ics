@@ -9,19 +9,6 @@ X-WR-CALDESC:Escalas de Gabrielly Barbosa no JNI Voluntários
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fo-e17-gaby@jni-voluntarios
-DTSTAMP:20260101T000000Z
-DTSTART:20261010T210000Z
-DTEND:20261010T223000Z
-SUMMARY:JNI | Criatividade | Fotografia
-DESCRIPTION:Discipulado · 18h–19h30\n\nStatus: pendente. Abra o app par
- a confirmar ou recusar.\n\nFunção: Foto · Fotografia\n\nApp: https://i
- gabrielbrito.github.io/JNI-Voluntarios/
-STATUS:TENTATIVE
-TRANSP:OPAQUE
-URL:https://igabrielbrito.github.io/JNI-Voluntarios/
-END:VEVENT
-BEGIN:VEVENT
 UID:fo-e26-gaby@jni-voluntarios
 DTSTAMP:20260101T000000Z
 DTSTART:20261107T210000Z
