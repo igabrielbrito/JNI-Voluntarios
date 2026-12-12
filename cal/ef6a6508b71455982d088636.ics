@@ -14,12 +14,27 @@ DTSTAMP:20260101T000000Z
 DTSTART:20261212T230000Z
 DTEND:20261213T010000Z
 SUMMARY:JNI | Criatividade | Captação/Edição
-DESCRIPTION:Culto CLOSE 26 JNI · 20h–22h\n\nStatus: pendente. Abra o ap
- p para confirmar ou recusar.\n\nFunção: Captação e Edição · Storys
- \n\nEscalados junto:\n- Gabriel Brito · Foto (Fotografia) · confirmado\
- n- Gabriel Brito · Edição (Fotografia) · confirmado\n\nApp: https://i
- gabrielbrito.github.io/JNI-Voluntarios/
-STATUS:TENTATIVE
+DESCRIPTION:Culto CLOSE 26 JNI · 20h–22h\n\nStatus: confirmada\n\nFunç
+ ão: Captação e Edição · Storys\n\nEscalados junto:\n- Gabriel Brito
+  · Foto (Fotografia) · confirmado\n- Gabriel Brito · Edição (Fotogra
+ fia) · confirmado\n\nApp: https://igabrielbrito.github.io/JNI-Voluntario
+ s/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://igabrielbrito.github.io/JNI-Voluntarios/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-e38-p1794667925077@jni-voluntarios
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:JNI | Criatividade | Captação/Edição
+DESCRIPTION:Festa de gala\n\nStatus: confirmada\n\nFunção: Captação e 
+ Edição · Storys\n\nEscalados junto:\n- Gusta · Foto (Fotografia) · c
+ onfirmado\n- Gabriel Brito · Foto (Fotografia) · confirmado\n- Gabriel 
+ Brito · Edição (Fotografia) · confirmado\n\nApp: https://igabrielbrit
+ o.github.io/JNI-Voluntarios/
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 URL:https://igabrielbrito.github.io/JNI-Voluntarios/
 END:VEVENT
