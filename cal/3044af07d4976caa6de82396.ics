@@ -9,19 +9,6 @@ X-WR-CALDESC:Escalas de Gusta no JNI Voluntários
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fo-e25-gusta@jni-voluntarios
-DTSTAMP:20260101T000000Z
-DTSTART:20261101T010000Z
-DTEND:20261101T033000Z
-SUMMARY:JNI | Criatividade | Fotografia
-DESCRIPTION:Comunhão · 22h–0h30\n\nStatus: pendente. Abra o app para c
- onfirmar ou recusar.\n\nFunção: Foto · Fotografia\n\nApp: https://igab
- rielbrito.github.io/JNI-Voluntarios/
-STATUS:TENTATIVE
-TRANSP:OPAQUE
-URL:https://igabrielbrito.github.io/JNI-Voluntarios/
-END:VEVENT
-BEGIN:VEVENT
 UID:fo-e30-gusta@jni-voluntarios
 DTSTAMP:20260101T000000Z
 DTSTART:20261121T230000Z
